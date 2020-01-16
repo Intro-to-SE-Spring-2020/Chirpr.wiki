@@ -1,1 +1,0 @@
-Made by: Justin Smith, Dylan Berbette, Keith Wilcox, and Pranay Marella for our Intro to Software Engineering project
