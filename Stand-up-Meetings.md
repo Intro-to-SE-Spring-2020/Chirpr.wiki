@@ -1,5 +1,3 @@
-# Stand-up Meeting Notes 
-
 # Sprint 1
 
 ### Week 2
