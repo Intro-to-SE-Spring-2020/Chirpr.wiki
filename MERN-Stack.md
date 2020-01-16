@@ -76,7 +76,7 @@ export default function LoginForm() {
 It is designed to build scalable applications, and can execute JavaScript code outside of the browser.
 All of our coding will be done in JavaScript so all of what we do will be ran on top of Node.js. *Install the LTS version*
 
-### The benefit
+### Benefits of the MERN stack
 
 The benefits of using the MERN stack are extensive, but one of the most noticeable is the use of one programming language across the whole application (*JavaScript*). This will allow for highly effective development and less worry of how to interpolate between languages.
 
