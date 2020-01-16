@@ -13,5 +13,4 @@ If you would like to contribute to our codebase, look at issues with the label *
 To set up your environment to contribute, follow the [Setup page](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Setup) on our wiki. 
 
 ### Pull Requests
-Please follow the PULL_REQUEST_TEMPLATE.md (found on the root directory of the project) 
-
+Please follow the [pull request template](https://github.com/Intro-to-SE-Spring-2020/Chirpr/blob/master/PULL_REQUEST_TEMPLATE.md) to raise a new pull request.
