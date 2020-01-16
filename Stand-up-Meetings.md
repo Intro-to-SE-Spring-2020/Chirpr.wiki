@@ -4,16 +4,16 @@
 
 ### Week 2
 * Participants: Everyone
-* Date: 01/13/2020
-* Time: Entire Lab
+* Date: 
+* Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 * Setting up environments and learning Git/GitHub
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 * Think about what technologies we will be using for the project
 
-Discussion Notes: None
+#### Discussion Notes: None
 
 ### Week 3
 NO LAB
@@ -23,23 +23,23 @@ NO LAB
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
-* USer stories due by the end of the week
+#### Discussion Notes:
+* User stories due by the end of the week
 
 ### Week 5
 * Participants: Everyone
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 # Sprint 2
 
@@ -48,33 +48,33 @@ Discussion Notes:
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 ### Week 7
 * Participants: Everyone
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 ### Week 8
 * Participants: Everyone
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 * System design due by midnight
 
 # Sprint 3 
@@ -85,11 +85,11 @@ Discussion Notes:
 * Time: 
 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 ### Week 10
 SPRING BREAK
@@ -99,11 +99,11 @@ SPRING BREAK
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 * Software Test Plan Document due this week
 
 # Sprint 4
@@ -113,11 +113,11 @@ Discussion Notes:
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 
 ### Week 13
@@ -125,20 +125,20 @@ Discussion Notes:
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
 ### Week 14
 * Participants: Everyone
 * Date: 
 * Time: 
 
-What We Have Been Doing (as a team):
+#### What We Have Been Doing (as a team):
 
-What We Will Be Doing (as a team): 
+#### What We Will Be Doing (as a team): 
 
-Discussion Notes:
+#### Discussion Notes:
 
