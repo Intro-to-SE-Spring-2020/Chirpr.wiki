@@ -10,4 +10,4 @@
 
 All JavaScript must adhere to [JavaScript Standard Style](https://standardjs.com/).
 
-OR we can relink this to adhere to a LINTER of our choice? Thoughts? @JustinSSmith
+OR we can relink this to adhere to a LINTER of our choice? 
