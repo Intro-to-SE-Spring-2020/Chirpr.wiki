@@ -13,7 +13,8 @@
 #### What We Will Be Doing (as a team): 
 * Think about what technologies we will be using for the project
 
-#### Discussion Notes: None
+#### Discussion Notes: 
+* None
 
 ### Week 3
 NO LAB
