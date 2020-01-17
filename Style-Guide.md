@@ -9,6 +9,10 @@
 ### JavaScript Styleguide
 
 * All JavaScript must adhere to [JavaScript Standard Style](https://standardjs.com/).
-* All variables and functions must follow [camelCase](https://en.wikipedia.org/wiki/Naming_convention_(programming)) naming convention. 
+* All variables and functions must follow [camelCase](https://en.wikipedia.org/wiki/Naming_convention_(programming)) naming convention.
+
+### CSS / SCSS Styleguide
+
+* All CSS and SCSS must adhere to [BEM Naming Convention](http://getbem.com/introduction/).
 
 OR we can relink this to adhere to a LINTER of our choice? 
