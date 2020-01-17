@@ -11,7 +11,7 @@
 * All JavaScript must adhere to [JavaScript Standard Style](https://standardjs.com/).
 * All variables and functions must follow [camelCase](https://en.wikipedia.org/wiki/Naming_convention_(programming)) naming convention.
 
-### CSS / SCSS Styleguide
+### CSS and SCSS Styleguide
 
 * All CSS and SCSS must adhere to [BEM Naming Convention](http://getbem.com/introduction/).
 
