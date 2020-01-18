@@ -55,6 +55,7 @@ client/                          <-- Root folder of React
 |   |   |   |   Button.test.js
 |___pages/                       <-- Pages will be built with components (pieces of a puzzle)
 |   |   index.js                 <-- Exports all pages
+|   |   Layout.js                <-- Layout component to wrap each page
 |   |___HomePage/
 |   |   |   HomePage.js
 |   |   |   HomePage.test.js
