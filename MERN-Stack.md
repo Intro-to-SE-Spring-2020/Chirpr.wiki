@@ -74,7 +74,7 @@ export default function LoginForm() {
 [Node.js](https://www.nodejs.org) is a JavaScript runtime built on Chrome's V8 JavaScript engine.
 
 It is designed to build scalable applications, and can execute JavaScript code outside of the browser.
-All of our coding will be done in JavaScript so all of what we do will be ran on top of Node.js. *Install the LTS version*
+All of our coding will be done in JavaScript so all of what we do will be ran on top (at least in development) of Node.js. *Install the LTS version*
 
 ### Benefits of the MERN stack
 
