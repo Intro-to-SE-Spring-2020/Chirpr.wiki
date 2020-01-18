@@ -15,4 +15,50 @@
 
 * All CSS and SCSS must adhere to [BEM Naming Convention](http://getbem.com/introduction/).
 
-OR we can relink this to adhere to a LINTER of our choice? 
+### File Naming and Folder Structure
+*This is just an example. Not our current project structure.*
+
+```
+server/
+|   README.md
+|   package.json
+|   server.js                    <-- Entry point of express server
+|___models/                      <-- For storing database Schemas
+|   |   User.js                  <-- Capitalize first letter and keep singular tense
+|   |   Chirp.js
+|   |   ...
+|___api/                         <-- Server-side REST API for database interaction
+|   |   index.js                 <-- Exports all API routes
+|   |   authentication.js        <-- API routes specific to auth
+|   |   ...
+client/                          <-- Root folder of React
+|   README.md
+|   package.json                 <-- Dependencies and scripts (e.g. npm run start)
+|___src/                         <-- Do not put client-side code outside of here
+|   |   index.js                 <-- Entry point of React client
+|   |   App.js
+|   |   App.test.js
+|___components/                  <-- Specific components that are unique
+|   |   index.js                 <-- Exports all components
+|   |___LoginForm/               <-- All components should be in their own folder
+|   |   |   LoginForm.js
+|   |   |   LoginForm.test.js
+|   |   |   LoginForm.css        <-- Not always required. Can also be .scss (Sass)
+|   |___common/                  <-- Common/Reusable components to reduce repeat code
+|   |   |   index.js             <-- Exports all common components
+|   |   |___Button/
+|   |   |   |   Button.js
+|   |   |   |   Button.test.js
+|___pages/                       <-- Pages will be built with components (pieces of a puzzle)
+|   |   index.js                 <-- Exports all pages
+|   |___HomePage/
+|   |   |   HomePage.js
+|   |   |   HomePage.test.js
+|   |   |   HomePage.css
+|   |   ...
+|___lib/                         <-- For client utility functions
+|   |   withAuth.js              <-- Wrapper for private pages (e.g. ProfilePage.js)
+|   |___api/
+|   |   |   index.js
+|   |   |   public.js            <-- Public client-side API requests
+```
