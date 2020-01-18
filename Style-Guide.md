@@ -33,6 +33,8 @@ server/
 |   |   index.js                 <-- Exports all API routes
 |   |   auth.js                  <-- API routes specific to authentication
 |   |   ...
+|___validators/                  <-- Data validation checks go here
+|   |   auth.js                  <-- Authentication data validation
 client/                          <-- Root folder of React
 |   README.md
 |   package.json                 <-- Dependencies and scripts (e.g. npm run start)
