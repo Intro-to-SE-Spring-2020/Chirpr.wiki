@@ -27,9 +27,11 @@ server/
 |   |   User.js                  <-- Capitalize first letter and keep singular tense
 |   |   Chirp.js
 |   |   ...
-|___api/                         <-- Server-side REST API for database interaction
+|___controllers/                 <-- Logic for server routes
+|   |   auth.js                  <-- Logic for authentication
+|___routes/                      <-- Server-side REST API routes for database interaction
 |   |   index.js                 <-- Exports all API routes
-|   |   authentication.js        <-- API routes specific to auth
+|   |   auth.js                  <-- API routes specific to authentication
 |   |   ...
 client/                          <-- Root folder of React
 |   README.md
