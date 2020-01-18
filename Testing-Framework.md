@@ -9,5 +9,3 @@ We will use Jest coupled with Enzyme for testing our React components.
 Enzyme's API is meant to be intuitive and flexible by mimicking jQuery's API for DOM manipulation and traversal.
 
 *We may use Mocha as well. I have not decided if we will need a different framework for the API testing.*
-
-Testing local copy push
