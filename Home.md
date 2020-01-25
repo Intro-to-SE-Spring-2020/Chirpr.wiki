@@ -9,7 +9,7 @@ This project is our take on the Twitter-like website that supports the basic Twi
 | Pranay Marella | pranmar123 | Project Manager
 | Keith Wilcox | Keithw12 | Product Owner
 | Justin Smith | JustinASmith | System Architect 
-| Dylan Berbette | DylanBerbette | Developer
+| Dylan Berbette | DylanBerbette | Scrum Master
 
 # Overview 
 * Information regarding Setup, Meeting Notes, Database Design, Contribution Guidelines, and User Stories can be found in this Wiki
