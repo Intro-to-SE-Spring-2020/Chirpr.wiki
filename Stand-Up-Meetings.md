@@ -19,15 +19,22 @@ NO LAB
 
 ### Week 4
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 1/27/2020
+* Time: 4:20
 
 #### What We Have Been Doing (as a team):
+- Setup boilerplate.
+- Set up the wiki.
 
 #### What We Will Be Doing (as a team): 
+- Finish up sprint 1.
+- Justin will setup some of the backup stuff.
+- 
 
 #### Discussion Notes:
 * User stories due by the end of the week
+* Link to tutorial will be added by Keith later.
+* 
 
 ### Week 5
 * Participants: Everyone
@@ -35,6 +42,7 @@ NO LAB
 * Time: 
 
 #### What We Have Been Doing (as a team):
+
 
 #### What We Will Be Doing (as a team): 
 
