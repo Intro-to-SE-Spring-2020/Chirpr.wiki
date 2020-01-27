@@ -11,7 +11,9 @@ NO LAB
 
 ##  Week 4
 ### Customer Feedback: 
-* None
+* Break down issues into different tags [FEATURE] (feature name)
+[USER] User story and link to feature
+[BUG],[ENHANCEMENT], etc. tags on general issues.
 
 ##  Week 5
 ### Customer Feedback: 
