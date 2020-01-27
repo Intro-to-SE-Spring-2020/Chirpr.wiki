@@ -30,7 +30,8 @@ NO LAB
 - Finish up sprint 1.
 - Justin will setup some of the backup stuff.
 - Keith will be learning tutorials.
-- Pranay will be learning tutorials and Dylan will be following it.
+- Pranay will be learning tutorials
+- Dylan will be learning tutorials.
 
 #### Discussion Notes:
 * User stories due by the end of the week
