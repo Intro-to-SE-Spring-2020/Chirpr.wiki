@@ -24,7 +24,7 @@ NO LAB
 
 #### What We Have Been Doing (as a team):
 - Setup boilerplate.
-- Set up the wiki.
+- Setup the wiki.
 
 #### What We Will Be Doing (as a team): 
 - Finish up sprint 1.
@@ -36,7 +36,7 @@ NO LAB
 #### Discussion Notes:
 * User stories due by the end of the week
 * Link to tutorial will be added by Keith later.
-* 
+
 
 ### Week 5
 * Participants: Everyone
