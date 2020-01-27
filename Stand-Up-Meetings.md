@@ -35,7 +35,7 @@ NO LAB
 
 #### Discussion Notes:
 * User stories due by the end of the week
-* Link to tutorial will be added by Keith later.
+* [MERN Stack Tutorial](https://www.youtube.com/watch?v=7CqJlxBYj-M)
 
 
 ### Week 5
