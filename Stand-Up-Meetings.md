@@ -29,7 +29,8 @@ NO LAB
 #### What We Will Be Doing (as a team): 
 - Finish up sprint 1.
 - Justin will setup some of the backup stuff.
-- 
+- Keith will be learning tutorials.
+- Pranay will be learning tutorials and Dylan will be following it.
 
 #### Discussion Notes:
 * User stories due by the end of the week
