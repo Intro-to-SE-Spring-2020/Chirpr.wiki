@@ -11,10 +11,9 @@ NO LAB
 
 ##  Week 4
 ### Customer Feedback: 
-* Break down issues into different tags [FEATURE] (feature name)
-* [USER] User story and link to the feature
-* [BUG],[ENHANCEMENT], etc. tags on general issues.
-
+* Break down issues into different types of labels. 
+* Create a schema
+* Class diagram
 ##  Week 5
 ### Customer Feedback: 
 * None
