@@ -45,6 +45,7 @@ NO LAB
 
 #### What We Have Been Doing (as a team):
 -Keith has been learning JavaScript.
+
 -Justin made the system architecture design and making the server code to connect to mongoDB.
 -Pranay has been breaking up the issues to be more in-depth.
 -Dylan has been watching tutorials to learn MERNstack and Javascript.
