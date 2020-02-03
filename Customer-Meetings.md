@@ -17,6 +17,7 @@ NO LAB
 ### Customer Feedback: 
 * Add more things to the architecture (style of architecture (mvc), are we going to handle load balancer, 
 * See more twitter oriented architecture in the high-level diagram. 
+* See class diagram, activity diagram (like how we are going to handle specific activities like if you follow a user, then how are we going to track? Use case wiki pages (flow chart))
 * Explain REST API and how we will 
 * Try to generate test documentation based on the comments, generate test reports (Sprint 4)
 * Generate test plan: that is the MVP and that's all we need.
