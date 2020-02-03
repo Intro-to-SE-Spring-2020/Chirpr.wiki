@@ -44,20 +44,20 @@ NO LAB
 * Time: 3:56
 
 #### What We Have Been Doing (as a team):
--Keith has been learning JavaScript.
-
--Justin made the system architecture design and making the server code to connect to mongoDB.
--Pranay has been breaking up the issues to be more in-depth.
--Dylan has been watching tutorials to learn MERNstack and Javascript.
+- Keith has been learning JavaScript.
+- Justin made the system architecture design and making the server code to connect to mongoDB.
+- Pranay has been breaking up the issues to be more in-depth.
+- Dylan has been watching tutorials to learn MERNstack and Javascript.
 
 
 #### What We Will Be Doing (as a team): 
 - Justin will be improving architecture. 
--Keith and Dylan will learn how to better use VSCode.
--Pranay will make a test plan template and learn tutorials. 
+- Keith and Dylan will learn how to better use VSCode.
+- Pranay will make a test plan template and learn tutorials. 
 
 
 #### Discussion Notes:
+- Bootstrap components are found on react-bootstrap.netlyfy.com
 
 # Sprint 2
 
