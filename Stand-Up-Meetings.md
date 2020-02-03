@@ -57,7 +57,8 @@ NO LAB
 
 
 #### Discussion Notes:
-- Bootstrap components are found on react-bootstrap.netlyfy.com
+- Bootstrap components are found on https://react-bootstrap.netlify.com/
+- To make changes or test, do a "git checkout -b <nameofBranch>" on the master branch and then you can play around with the master code
 
 # Sprint 2
 
