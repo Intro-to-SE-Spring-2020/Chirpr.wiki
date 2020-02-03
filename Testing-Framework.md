@@ -1,11 +1,9 @@
 ## Jest
 [Jest](https://jestjs.io/docs/en/tutorial-react) is a delightful JavaScript Testing Framework with a focus on simplicity.
 
-We will use Jest coupled with Enzyme for testing our React components.
+We will use Jest React components along with testing our Express backend API.
 
-## Enzyme
-[Enzyme](https://airbnb.io/enzyme/docs/guides/jest.html) is a JavaScript Testing utility for React that makes it easier to test your React Components' output. You can also manipulate, traverse, and in some ways simulate runtime given the output.
+## Insomnia REST Client
+[Insomnia](https://insomnia.rest) is a piece of software used for testing HTTP methods and more.
 
-Enzyme's API is meant to be intuitive and flexible by mimicking jQuery's API for DOM manipulation and traversal.
-
-*We may use Mocha as well. I have not decided if we will need a different framework for the API testing.*
+We will use Insomnia REST Client to test our API endpoints as we develop and later figure out how to test pragmatically using Jest.
