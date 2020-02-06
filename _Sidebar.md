@@ -12,7 +12,7 @@
     * [System Architecture](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/System-Architecture-Design)
   * [Tools](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Tools)
     * [MERN Stack](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/MERN-Stack)
-    * [Testing Framework](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Testing-Framework)
+    * [Testing Framework and Tools](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Testing-Framework-and-Tools)
   * [User Stories](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/User-Stories)
 
 
