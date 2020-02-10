@@ -1,7 +1,8 @@
 ## This page contains information about the tools used in this project
 
 ### Framework Used
-(ADD SHORT DESCRIPTION ABOUT MERN STACK AND THEN ADD HYPERLINK TO MERN STACK PAGE)
-
+* Details regarding framework that was used can be found on this [page.](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/MERN-Stack)
 ### Testing Framework
-(ADD SHORT DESCRIPTION OF TESTING FRAMEWORK AND THEN ADD HYPERLINK TO TESTING FRAMEWORK PAGE ) 
+* Details regarding testing framework that was used can be found on this [page.](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Testing-Framework-and-Tools)
+### Tutorials
+* Tutorials can be found on this [page.](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Tutorials)
