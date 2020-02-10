@@ -64,12 +64,15 @@ NO LAB
 
 ### Week 6
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 02/10/2020
+* Time: 4:00 PM
 
 #### What We Have Been Doing (as a team):
+* Still learning React
+
 
 #### What We Will Be Doing (as a team): 
+* Stories have been assigned. The goal is to finish the Register/Login epic by next week's lab. 
 
 #### Discussion Notes:
 
