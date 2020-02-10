@@ -25,7 +25,8 @@ NO LAB
 
 ##  Week 6
 ### Customer Feedback: 
-* None
+* The high-level diagram is nice to have, but it is not going to be graded. 
+* 
 
 ##  Week 7
 ### Customer Feedback: 
