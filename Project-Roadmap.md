@@ -1,7 +1,7 @@
 ## Sprint #1: Work on Requirements and Design
 
-## Sprint #2: Core Features Implementation/Testing Plan
+## Sprint #2: Core Features Implementation
 
-## Sprint #3: Testing/Additional Features
+## Sprint #3: Core Features Implementation (Cont.)/Testing PlanTesting/Additional Features
 
-## Sprint #4: Bug Fixing/Final Testing/Project Demo
+## Sprint #4: Additional Features/Bug Fixing/Final Testing/Project Demo
