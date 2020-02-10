@@ -13,6 +13,7 @@
   * [Tools](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Tools)
     * [MERN Stack](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/MERN-Stack)
     * [Testing Framework and Tools](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Testing-Framework-and-Tools)
+    * [Tutorials](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Tutorials)
   * [User Stories](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/User-Stories)
 
 
