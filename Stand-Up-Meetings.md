@@ -86,8 +86,7 @@ NO LAB
 * Working on login/register components
 * Navbar is finished and in the process of review
 * Sequence diagrams are finished
-* Working on landing page 
-* 
+* Working on landing page.
 
 #### What We Will Be Doing (as a team): 
 * Get a class diagram made by next meeting.
@@ -96,6 +95,7 @@ NO LAB
 * Justin will work on making a chirp.
 
 #### Discussion Notes:
+Justin will not be at the Week 8 meeting.
 
 ### Week 8
 * Participants: Everyone
