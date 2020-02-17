@@ -30,7 +30,8 @@ NO LAB
 
 ##  Week 7
 ### Customer Feedback: 
-* None
+* Get the tweet feature implemented and start working on another feature
+* 
 
 ##  Week 8
 ### Customer Feedback: 
