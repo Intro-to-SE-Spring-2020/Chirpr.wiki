@@ -78,11 +78,15 @@ NO LAB
 
 ### Week 7
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 02/17/2020
+* Time: 3:48
 
 #### What We Have Been Doing (as a team):
-
+* Finished login and registration backend setup (90% finished with backend)
+* Working on login/register components
+* Navbar is finished and in the process of review
+* Sequence diagrams are finished
+* Working on landing page 
 #### What We Will Be Doing (as a team): 
 
 #### Discussion Notes:
