@@ -87,7 +87,13 @@ NO LAB
 * Navbar is finished and in the process of review
 * Sequence diagrams are finished
 * Working on landing page 
+* 
+
 #### What We Will Be Doing (as a team): 
+* Get a class diagram made by next meeting.
+* Pranay Working on landing page
+* Keith is working on making the login/registration. 
+* Justin will work on making a chirp.
 
 #### Discussion Notes:
 
