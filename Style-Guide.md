@@ -19,7 +19,7 @@
 *This is just an example. Not our current project structure.*
 
 ```
-server/
+backend/
 |   README.md
 |   package.json
 |   server.js                    <-- Entry point of express server
@@ -35,6 +35,8 @@ server/
 |   |   ...
 |___validators/                  <-- Data validation checks go here
 |   |   auth.js                  <-- Authentication data validation
+|___middleware/                  <-- Custom express middleware (e.g. auth)
+|   |   auth.js                  <-- Verify JWT on protected route
 client/                          <-- Root folder of React
 |   README.md
 |   package.json                 <-- Dependencies and scripts (e.g. npm run start)
