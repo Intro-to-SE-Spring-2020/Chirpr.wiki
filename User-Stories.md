@@ -33,3 +33,7 @@
 ### Unchirp
 * As a user, I want to be able to unchirp other user's chirps.
 ![Unchirp](https://i.imgur.com/r3pK0eZ.png)
+
+### Profile
+* As a user, I want to be able to create my profile homepage
+![Profile](https://i.imgur.com/zUaurtT.png)
