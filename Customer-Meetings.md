@@ -26,7 +26,8 @@ NO LAB
 ##  Week 6
 ### Customer Feedback: 
 * The high-level diagram is nice to have, but it is not going to be graded. 
-* 
+* Plan is presented and approved by TA. 
+
 
 ##  Week 7
 ### Customer Feedback: 
