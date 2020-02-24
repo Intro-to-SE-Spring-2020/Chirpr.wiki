@@ -35,7 +35,7 @@ NO LAB
 
 ##  Week 8
 ### Customer Feedback: 
-* None
+* Rendering feed is for the backlog. 
 
 ##  Week 9
 ### Customer Feedback: 
