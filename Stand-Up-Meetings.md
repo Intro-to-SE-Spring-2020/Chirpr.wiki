@@ -125,8 +125,11 @@ Finished sprint 2, worked on profile page core feature.
 
 #### What We Will Be Doing (as a team): 
 Update profile homepage.(Editing)
+
 Pranay will make a default cover.
+
 Start finishing all the the three code features.
+
 Justin will start on creating a chirp.
 
 
