@@ -120,17 +120,14 @@ Justin will not be at the Week 8 meeting.
 
 
 #### What We Have Been Doing (as a team):
-Finished sprint 2, worked on profile page core feature.
+* Finished sprint 2, worked on profile page core feature.
 
 
 #### What We Will Be Doing (as a team): 
-Update profile homepage.(Editing)
-
-Pranay will make a default cover.
-
-Start finishing all the the three code features.
-
-Justin will start on creating a chirp.
+* Update profile homepage.(Editing)
+* Pranay will make a default cover.
+* Start finishing all the the three code features.
+* Justin will start on creating a chirp.
 
 
 
