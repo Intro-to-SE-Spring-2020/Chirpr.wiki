@@ -10,7 +10,7 @@
   * [Design](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/System-Architecture-Design)
     * [Database Design](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Database-Design)
     * [System Architecture](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/System-Architecture-Design)
-    * [User Stories](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/User-Stories)
+    * [User Stories/Schemas](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/User-Stories)
     * [Class Diagram](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Class-Diagram)
   * [Tools](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/Tools)
     * [MERN Stack](https://github.com/Intro-to-SE-Spring-2020/Chirpr/wiki/MERN-Stack)
