@@ -40,7 +40,7 @@ NO LAB
 
 ##  Week 9
 ### Customer Feedback: 
-* None
+* TA liked our plan and we will make a testing plan.
 
 ##  Week 10
 NO LAB
