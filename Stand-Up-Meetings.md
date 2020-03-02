@@ -99,13 +99,15 @@ Justin will not be at the Week 8 meeting.
 
 ### Week 8
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: Feb 24th
+* Time: 4:00 PM
 
 #### What We Have Been Doing (as a team):
+* Working on login/profile/feed page
 
 #### What We Will Be Doing (as a team): 
-
+* Demoed to TA
+* Continue implmentation of features
 #### Discussion Notes:
 * System design due by midnight
 
