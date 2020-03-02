@@ -115,13 +115,21 @@ Justin will not be at the Week 8 meeting.
 
 ### Week 9
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 3/2/2020
+* Time: 3:38
 
 
 #### What We Have Been Doing (as a team):
+Finished sprint 2, worked on profile page core feature.
+
 
 #### What We Will Be Doing (as a team): 
+Update profile homepage.(Editing)
+Pranay will make a default cover.
+Start finishing all the the three code features.
+Justin will start on creating a chirp.
+
+
 
 #### Discussion Notes:
 
