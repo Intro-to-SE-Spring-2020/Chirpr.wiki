@@ -126,7 +126,7 @@ Justin will not be at the Week 8 meeting.
 #### What We Will Be Doing (as a team): 
 * Update profile homepage.(Editing)
 * Pranay will make a default cover.
-* Start finishing all the the three code features.
+* Start finishing all the the three core features.
 * Justin will start on creating a chirp/bouncing around.
 * Dylan will work on modal.
 * Keith will work on making chirp component.
