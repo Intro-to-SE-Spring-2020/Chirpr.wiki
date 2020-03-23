@@ -47,7 +47,19 @@ NO LAB
 
 ##  Week 11
 ### Customer Feedback: 
-* None
+* Email sent to TA: 
+``` Dear Mr. Anh,
+
+We are almost finished with our last 3 core features. Justin is working on rechirp and like right now and we should be finished with it by this week. I sent you over the test plan for you to review.
+
+
+Are there any comments or concerns? 
+
+
+Thank you,
+Chirpr Team 
+```
+
 
 ##  Week 12
 ### Customer Feedback: 
