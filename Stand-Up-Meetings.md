@@ -141,15 +141,19 @@ SPRING BREAK
 
 ### Week 11
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 03/23/2020
+* Time: 4:00 PM
 
 #### What We Have Been Doing (as a team):
+* Justin implemented profile/chirp
+* Bug filed for login (investigation needed)
+* Rechirp and like is still to be done (logic needed on the front end and connected to backend)
 
 #### What We Will Be Doing (as a team): 
+* Justin is working on rechirp and like. 
 
 #### Discussion Notes:
-* Software Test Plan Document due this week
+* Software Test plan being reviewed by Mr. Anh.
 
 # Sprint 4
 
