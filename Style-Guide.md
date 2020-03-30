@@ -16,7 +16,7 @@
 * All CSS and SCSS must adhere to [BEM Naming Convention](http://getbem.com/introduction/).
 
 ### File Naming and Folder Structure
-*This is just an example. Not our current project structure.*
+
 
 ```
 backend/
