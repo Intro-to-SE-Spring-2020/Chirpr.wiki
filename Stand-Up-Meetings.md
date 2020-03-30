@@ -155,19 +155,22 @@ SPRING BREAK
 #### Discussion Notes:
 * Software Test plan being reviewed by Mr. Anh.
 
-# Sprint 4
+# Sprint 3
 
 ### Week 12
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 03/30/2020
+* Time: 3:30 PM
 
 #### What We Have Been Doing (as a team):
+- Justin has been grinding on the Chirpr lab. 
 
 #### What We Will Be Doing (as a team): 
+- Setting up an orientation testing workshop. 
 
 #### Discussion Notes:
 
+# Sprint 4
 
 ### Week 13
 * Participants: Everyone
