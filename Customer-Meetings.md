@@ -60,10 +60,12 @@ Thank you,
 Chirpr Team 
 ```
 
+Mr. Anh replied and said everything looked good and gave some feedback on the Test plan.
+
 
 ##  Week 12
 ### Customer Feedback: 
-* None
+* Talked to Mr. Anh. He requested test reports, etc.
 
 ##  Week 13
 ### Customer Feedback: 
