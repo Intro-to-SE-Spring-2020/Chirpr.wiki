@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/rdHPc04/chirpr-removebg-preview.png" width="500" height="300">
+<img alt="test" src="https://i.ibb.co/rdHPc04/chirpr-removebg-preview.png" width="500" height="300">
 
 ## Welcome to the Chirpr 
 This project is our take on the Twitter-like website that supports the basic Twitter functionalities with additional features. All discussion and documentation related to this project can be found on the GitHub repository. 
