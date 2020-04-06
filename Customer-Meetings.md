@@ -69,7 +69,7 @@ Mr. Anh replied and said everything looked good and gave some feedback on the Te
 
 ##  Week 13
 ### Customer Feedback: 
-* None
+* Updated Mr. Anh about the project's status. 
 
 ##  Week 14
 ### Customer Feedback: 
