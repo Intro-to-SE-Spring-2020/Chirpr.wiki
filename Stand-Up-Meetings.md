@@ -181,9 +181,11 @@ SPRING BREAK
 * Working on bug fixes and testing
 * Justin led the testing workshop and created a tutorial for the testing. The testing guide can be found [here.](https://www.youtube.com/watch?v=jHdF4d7e1hM&feature=youtu.be)
 * Dylan and Keith have been working on testing
+* Justin ported the project to Travis CI
 #### What We Will Be Doing (as a team): 
 * The entire team will be focused on finishing out testing and achieving the 85% test coverage mark. 
 * Pranay will continue working on the Project Release document. 
+* Self-assessment is due 4/14
 #### Discussion Notes:
 * 
 ### Week 14
