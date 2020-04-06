@@ -174,15 +174,18 @@ SPRING BREAK
 
 ### Week 13
 * Participants: Everyone
-* Date: 
-* Time: 
+* Date: 04/06/2020
+* Time: 3:15 PM
 
 #### What We Have Been Doing (as a team):
-
+* Working on bug fixes and testing
+* Justin led the testing workshop and created a tutorial for the testing. The testing guide can be found [here.](https://www.youtube.com/watch?v=jHdF4d7e1hM&feature=youtu.be)
+* Dylan and Keith have been working on testing
 #### What We Will Be Doing (as a team): 
-
+* The entire team will be focused on finishing out testing and achieving the 85% test coverage mark. 
+* Pranay will continue working on the Project Release document. 
 #### Discussion Notes:
-
+* 
 ### Week 14
 * Participants: Everyone
 * Date: 
