@@ -11,7 +11,7 @@
 ### Create a new chirp
 * As a user, I want to be able to post my chirp. 
 * [Issue #36](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/36)
-[https://i.imgur.com/9PG5FoK.png](Create chirp)
+![Create Chirp](https://i.imgur.com/9PG5FoK.png)
 ### Follow a user
 * As a user, I want to be able to follow other users. 
 * [Issue #41](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/41)
