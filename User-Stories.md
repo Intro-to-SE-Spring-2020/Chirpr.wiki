@@ -6,7 +6,7 @@
 ![Register](https://i.imgur.com/2Fl1Dkm.png)
 
 * As a new user, I want to be able to log in to Chirpr
-[Issue #32](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/32)
+* [Issue #32](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/32)
 ![Login](https://i.imgur.com/3xFexqd.png)
 ### Create a new chirp
 * As a user, I want to be able to post my chirp. 
