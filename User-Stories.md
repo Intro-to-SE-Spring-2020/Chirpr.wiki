@@ -15,7 +15,7 @@
 ### Follow a user
 * As a user, I want to be able to follow other users. 
 * [Issue #41](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/41)
-
+![Follow User](https://i.imgur.com/p0g3hYe.png)
 ### Unfollow a user
 * As a user, I want to be able to unfollow other users.
 * [Issue #42](https://github.com/Intro-to-SE-Spring-2020/Chirpr/issues/42)
