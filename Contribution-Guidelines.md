@@ -14,3 +14,11 @@ To set up your environment to contribute, follow the [Setup page](https://github
 
 ### Pull Requests
 Please follow the [pull request template](https://github.com/Intro-to-SE-Spring-2020/Chirpr/blob/master/PULL_REQUEST_TEMPLATE.md) to raise a new pull request.
+
+## Styleguides
+
+### Git Commit Messages
+
+* Use the present tense ("Add feature" not "Added feature")
+* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
+* Limit the first line to 72 characters or less
